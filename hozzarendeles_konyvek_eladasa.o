@@ -1,0 +1,191 @@
+Problem:    bla
+Rows:       18
+Columns:    66 (66 integer, 66 binary)
+Non-zeros:  166
+Status:     INTEGER OPTIMAL
+Objective:  income = 29900 (MAXimum)
+
+   No.   Row name        Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 income                  29900                             
+     2 OneBookOneBuyer[HarryPotter]
+                                   1                           1 
+     3 OneBookOneBuyer[Operaciokutatas]
+                                   1                           1 
+     4 OneBookOneBuyer[Szakacskonyv]
+                                   1                           1 
+     5 OneBookOneBuyer[AKetTorony]
+                                   1                           1 
+     6 OneBookOneBuyer[AgyuruSzovetsege]
+                                   1                           1 
+     7 OneBookOneBuyer[KiralyVisszater]
+                                   1                           1 
+     8 OneBookOneBuyer[Dune]
+                                   1                           1 
+     9 OneBookOneBuyer[Alapitvany]
+                                   1                           1 
+    10 OneBookOneBuyer[Algoritmusok]
+                                   1                           1 
+    11 OneBookOneBuyer[AgathaChristie]
+                                   1                           1 
+    12 OneBookOneBuyer[APalUtcaiFiuk]
+                                   1                           1 
+    13 FriendBudgetLimit[Anna]
+                                4500                        5000 
+    14 FriendBudgetLimit[Bela]
+                                2500                        3000 
+    15 FriendBudgetLimit[Cecil]
+                                7000                        8000 
+    16 FriendBudgetLimit[Denes]
+                                6900                        7300 
+    17 FriendBudgetLimit[Elemer]
+                                5500                        6000 
+    18 FriendBudgetLimit[Fanni]
+                                3500                        4500 
+
+   No. Column name       Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 Sell[HarryPotter,Anna]
+                    *              1             0             1 
+     2 Sell[Operaciokutatas,Anna]
+                    *              0             0             1 
+     3 Sell[Szakacskonyv,Anna]
+                    *              0             0             1 
+     4 Sell[AKetTorony,Anna]
+                    *              0             0             1 
+     5 Sell[AgyuruSzovetsege,Anna]
+                    *              0             0             1 
+     6 Sell[KiralyVisszater,Anna]
+                    *              0             0             1 
+     7 Sell[Dune,Anna]
+                    *              0             0             1 
+     8 Sell[Alapitvany,Anna]
+                    *              0             0             1 
+     9 Sell[Algoritmusok,Anna]
+                    *              0             0             1 
+    10 Sell[AgathaChristie,Anna]
+                    *              1             0             1 
+    11 Sell[APalUtcaiFiuk,Anna]
+                    *              0             0             1 
+    12 Sell[HarryPotter,Bela]
+                    *              0             0             1 
+    13 Sell[Operaciokutatas,Bela]
+                    *              0             0             1 
+    14 Sell[Szakacskonyv,Bela]
+                    *              0             0             1 
+    15 Sell[AKetTorony,Bela]
+                    *              1             0             1 
+    16 Sell[AgyuruSzovetsege,Bela]
+                    *              0             0             1 
+    17 Sell[KiralyVisszater,Bela]
+                    *              0             0             1 
+    18 Sell[Dune,Bela]
+                    *              0             0             1 
+    19 Sell[Alapitvany,Bela]
+                    *              0             0             1 
+    20 Sell[Algoritmusok,Bela]
+                    *              0             0             1 
+    21 Sell[AgathaChristie,Bela]
+                    *              0             0             1 
+    22 Sell[APalUtcaiFiuk,Bela]
+                    *              0             0             1 
+    23 Sell[HarryPotter,Cecil]
+                    *              0             0             1 
+    24 Sell[Operaciokutatas,Cecil]
+                    *              1             0             1 
+    25 Sell[Szakacskonyv,Cecil]
+                    *              1             0             1 
+    26 Sell[AKetTorony,Cecil]
+                    *              0             0             1 
+    27 Sell[AgyuruSzovetsege,Cecil]
+                    *              0             0             1 
+    28 Sell[KiralyVisszater,Cecil]
+                    *              0             0             1 
+    29 Sell[Dune,Cecil]
+                    *              0             0             1 
+    30 Sell[Alapitvany,Cecil]
+                    *              0             0             1 
+    31 Sell[Algoritmusok,Cecil]
+                    *              0             0             1 
+    32 Sell[AgathaChristie,Cecil]
+                    *              0             0             1 
+    33 Sell[APalUtcaiFiuk,Cecil]
+                    *              0             0             1 
+    34 Sell[HarryPotter,Denes]
+                    *              0             0             1 
+    35 Sell[Operaciokutatas,Denes]
+                    *              0             0             1 
+    36 Sell[Szakacskonyv,Denes]
+                    *              0             0             1 
+    37 Sell[AKetTorony,Denes]
+                    *              0             0             1 
+    38 Sell[AgyuruSzovetsege,Denes]
+                    *              0             0             1 
+    39 Sell[KiralyVisszater,Denes]
+                    *              1             0             1 
+    40 Sell[Dune,Denes]
+                    *              0             0             1 
+    41 Sell[Alapitvany,Denes]
+                    *              1             0             1 
+    42 Sell[Algoritmusok,Denes]
+                    *              0             0             1 
+    43 Sell[AgathaChristie,Denes]
+                    *              0             0             1 
+    44 Sell[APalUtcaiFiuk,Denes]
+                    *              1             0             1 
+    45 Sell[HarryPotter,Elemer]
+                    *              0             0             1 
+    46 Sell[Operaciokutatas,Elemer]
+                    *              0             0             1 
+    47 Sell[Szakacskonyv,Elemer]
+                    *              0             0             1 
+    48 Sell[AKetTorony,Elemer]
+                    *              0             0             1 
+    49 Sell[AgyuruSzovetsege,Elemer]
+                    *              1             0             1 
+    50 Sell[KiralyVisszater,Elemer]
+                    *              0             0             1 
+    51 Sell[Dune,Elemer]
+                    *              1             0             1 
+    52 Sell[Alapitvany,Elemer]
+                    *              0             0             1 
+    53 Sell[Algoritmusok,Elemer]
+                    *              0             0             1 
+    54 Sell[AgathaChristie,Elemer]
+                    *              0             0             1 
+    55 Sell[APalUtcaiFiuk,Elemer]
+                    *              0             0             1 
+    56 Sell[HarryPotter,Fanni]
+                    *              0             0             1 
+    57 Sell[Operaciokutatas,Fanni]
+                    *              0             0             1 
+    58 Sell[Szakacskonyv,Fanni]
+                    *              0             0             1 
+    59 Sell[AKetTorony,Fanni]
+                    *              0             0             1 
+    60 Sell[AgyuruSzovetsege,Fanni]
+                    *              0             0             1 
+    61 Sell[KiralyVisszater,Fanni]
+                    *              0             0             1 
+    62 Sell[Dune,Fanni]
+                    *              0             0             1 
+    63 Sell[Alapitvany,Fanni]
+                    *              0             0             1 
+    64 Sell[Algoritmusok,Fanni]
+                    *              1             0             1 
+    65 Sell[AgathaChristie,Fanni]
+                    *              0             0             1 
+    66 Sell[APalUtcaiFiuk,Fanni]
+                    *              0             0             1 
+
+Integer feasibility conditions:
+
+KKT.PE: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+KKT.PB: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+End of output
